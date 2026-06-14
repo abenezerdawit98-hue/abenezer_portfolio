@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abenezer — Web Developer</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <a href="#home" class="nav-logo"><span class="logo-accent">B</span>eni</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <i class="bx bx-menu"></i>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">👋 Hello, I'm</p>
+        <h1 class="hero-name">Abenezer</h1>
+        <h2 class="hero-role">
+          <span class="typed-wrapper">
+            <span class="typed" id="typed-text"></span><span class="cursor">|</span>
+          </span>
+        </h2>
+        <p class="hero-bio">
+          I build things for the web — from clean, accessible front-ends to 
+          efficient back-end systems. I care deeply about the details that make 
+          a great user experience.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/abenezerdawit98" aria-label="GitHub" class="social-link"><i class="bx bxl-github"></i></a>
+          <a href="#" aria-label="Twitter" class="social-link"><i class="bx bxl-twitter"></i></a>
+          <a href="#" aria-label="YouTube" class="social-link"><i class="bx bxl-youtube"></i></a>
+          <a href="#" aria-label="Facebook" class="social-link"><i class="bx bxl-facebook-circle"></i></a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <div class="hero-img-ring">
+          <img src="image/photo_1_2026-06-14_22-23-51.jpg" alt="Abenezer — Web Developer" class="hero-img">
+        </div>
+        <div class="hero-blob" aria-hidden="true"></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+      <i class="bx bx-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-img-wrap">
+          <img src="image/photo_3_2026-06-14_22-23-51.jpg" alt="Abenezer at work" class="about-img">
+          <div class="about-badge">
+            <span class="badge-number">1+</span>
+            <span class="badge-text">Years building</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">About me</p>
+          <h2 class="section-title">Turning ideas into<br>working products</h2>
+          <p class="about-para">
+            I'm a web developer based in Addis Ababa with a passion for building 
+            things that are both beautiful and functional. I've worked across the stack — 
+            HTML, CSS, and JavaScript on the front, Node.js and MySQL on the back.
+          </p>
+          <p class="about-para">
+            Outside of code, I follow design trends, experiment with new tools, and 
+            try to stay curious. That mix keeps my work fresh and keeps me growing.
+          </p>
+          <div class="about-chips">
+            <span class="chip">Open to work</span>
+            <span class="chip">Remote-friendly</span>
+            <span class="chip">Fast learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <p class="section-eyebrow center">What I work with</p>
+      <h2 class="section-title center">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="bx bxl-html5 skill-icon html"></i>
+          <span class="skill-name">HTML5</span>
+          <span class="skill-desc">Semantic & accessible markup</span>
+        </div>
+        <div class="skill-card">
+          <i class="bx bxl-css3 skill-icon css"></i>
+          <span class="skill-name">CSS3</span>
+          <span class="skill-desc">Responsive layouts & animation</span>
+        </div>
+        <div class="skill-card">
+          <i class="bx bxl-javascript skill-icon js"></i>
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-desc">Modern ES6+ & DOM mastery</span>
+        </div>
+        <div class="skill-card">
+          <i class="bx bxl-react skill-icon react"></i>
+          <span class="skill-name">React</span>
+          <span class="skill-desc">Component-driven UIs</span>
+        </div>
+        <div class="skill-card">
+          <i class="bx bxl-nodejs skill-icon node"></i>
+          <span class="skill-name">Node.js</span>
+          <span class="skill-desc">REST APIs & server logic</span>
+        </div>
+        <div class="skill-card">
+          <i class="bx bxs-data skill-icon sql"></i>
+          <span class="skill-name">MySQL</span>
+          <span class="skill-desc">Relational data & queries</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <p class="section-eyebrow center">What I've built</p>
+      <h2 class="section-title center">Projects</h2>
+      <p class="section-sub center">A selection of my recent work across front-end, back-end, and UI/UX.</p>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-icons frontend-bg">
+            <i class="bx bxl-html5"></i>
+            <i class="bx bxl-css3"></i>
+            <i class="bx bxl-javascript"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag frontend-tag">Front-end</span>
+            <h3>Front-end Development</h3>
+            <p>Responsive, dynamic interfaces using HTML5, CSS3, and JavaScript — clean design, smooth animations, mobile-first layouts.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icons backend-bg">
+            <i class="bx bxl-nodejs"></i>
+            <i class="bx bxs-data"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag backend-tag">Back-end</span>
+            <h3>Back-end Development</h3>
+            <p>Database-driven apps, REST APIs, and server-side logic with Node.js and SQL/NoSQL. Focused on performance and security.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icons uiux-bg">
+            <i class="bx bx-palette"></i>
+            <i class="bx bx-desktop"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag uiux-tag">UI / UX</span>
+            <h3>UI/UX Design</h3>
+            <p>Visual identities, wireframes, and interfaces built around human-centered design — intuitive, accessible, and beautiful.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-eyebrow center">Let's talk</p>
+      <h2 class="section-title center">Get in touch</h2>
+      <p class="section-sub center">Have a project in mind, or just want to say hi? Drop me a message and I'll get back to you.</p>
+
+      <div class="contact-card">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="Abenezer Girma" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me what you're working on..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send message <i class="bx bx-send"></i>
+          </button>
+          <p class="form-note" id="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo"><span class="logo-accent">B</span>eni</p>
+      <p class="footer-copy">© 2025 Abenezer. Built with care.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="bx bxl-facebook-circle"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* Nav toggle */
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.querySelector('i').classList.toggle('bx-x');
+      toggle.querySelector('i').classList.toggle('bx-menu');
+    });
+
+    /* Close nav on link click (mobile) */
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.querySelector('i').classList.add('bx-menu');
+        toggle.querySelector('i').classList.remove('bx-x');
+      });
+    });
+
+    /* Sticky nav shadow on scroll */
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    /* Typed text effect */
+    const roles = ['Web Developer.', 'Front-end Dev.', 'Back-end Dev.', 'UI/UX Thinker.'];
+    let ri = 0, ci = 0, deleting = false;
+    const el = document.getElementById('typed-text');
+    function type() {
+      const word = roles[ri];
+      el.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
+      if (!deleting && ci > word.length)      { deleting = true; setTimeout(type, 1400); return; }
+      if (deleting && ci < 0)                 { deleting = false; ri = (ri + 1) % roles.length; }
+      setTimeout(type, deleting ? 55 : 90);
+    }
+    type();
+
+    /* Subtle scroll reveal */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.skill-card, .project-card, .about-inner, .contact-card').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    /* Contact form – basic UX */
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.textContent = '✓ Message sent! I'll be in touch soon.';
+      status.style.color = '#6fa030';
+      this.reset();
+      setTimeout(() => status.textContent = '', 5000);
+    });
+  </script>
+</body>
+</html>
